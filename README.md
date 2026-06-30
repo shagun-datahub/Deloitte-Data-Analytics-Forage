@@ -49,7 +49,5 @@ and factory locations?
 
 ---
 
-## Dashboard Preview
-![Dashboard](C:\Users\shagu\Desktop\daikibo-telemetry-data.json)
 
----
+
